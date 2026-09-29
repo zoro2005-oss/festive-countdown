@@ -1,0 +1,3 @@
+import { Clock3, Grid2X2, Home, MessageCircleQuestion, Sparkles } from "lucide-react";
+const links = [{id:"accueil",label:"Accueil",icon:Home},{id:"soiree",label:"La soirée",icon:Clock3},{id:"selection",label:"Sélection",icon:Grid2X2},{id:"methode",label:"Méthode",icon:Sparkles},{id:"faq",label:"FAQ",icon:MessageCircleQuestion}];
+export function Navigation() { return <><nav className="side-nav" aria-label="Navigation de la page"><a href="#accueil" className="brand-mark"><span>MP</span><b>Minuit Pile</b></a>{links.map(({id,label}) => <a href={`#${id}`} key={id}><i />{label}</a>)}</nav><nav className="mobile-nav" aria-label="Navigation mobile">{links.slice(0,4).map(({id,label,icon:Icon}) => <a href={`#${id}`} key={id}><Icon /><span>{label}</span></a>)}</nav></>; }

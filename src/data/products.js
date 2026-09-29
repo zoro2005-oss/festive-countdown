@@ -1,0 +1,17 @@
+export const moments = [
+  { id: "accueil", heure: "20h", titre: "Accueil & déco", description: "Posez l’ambiance dès la porte ouverte.", products: ["guirlande-led", "kit-deco"] },
+  { id: "ambiance", heure: "22h", titre: "Tenue & ambiance", description: "Faites monter le tempo sans en faire trop.", products: ["accessoires-photo", "enceinte"] },
+  { id: "table", heure: "23h", titre: "Table & boissons", description: "Préparez le toast avant le décompte.", products: ["coupes", "chemin-table"] },
+  { id: "minuit", heure: "Minuit", titre: "Cadeaux & étincelles", description: "Gardez la surprise pour les douze coups.", products: ["boites-cadeaux", "cierges-magiques"] },
+];
+
+export const products = [
+  { id: "guirlande-led", nom: "Guirlande LED blanc froid", moment: "accueil", description: "Une lumière nette et modulable pour encadrer la pièce.", points: ["Lueur blanc froid", "Installation rapide", "Plusieurs modes"], specs: { usage: "Décoration", installation: "À suspendre", ambiance: "Lumineuse", réutilisable: "Oui" }, size: "large", image: "guirlande" },
+  { id: "kit-deco", nom: "Kit déco argent & bleu", moment: "accueil", description: "Un ensemble cohérent pour habiller l’entrée et le salon.", points: ["Palette assortie", "Décor immédiat", "Facile à répartir"], specs: { usage: "Décoration", installation: "À disposer", ambiance: "Festive", réutilisable: "Partiel" }, size: "small", image: "decor" },
+  { id: "accessoires-photo", nom: "Accessoires photo de soirée", moment: "ambiance", description: "Des accessoires sobres pour lancer les photos de groupe.", points: ["Formats variés", "Prêts à utiliser", "Pour tous les invités"], specs: { usage: "Animation", installation: "À tenir", ambiance: "Complice", réutilisable: "Oui" }, size: "small", image: "tenue" },
+  { id: "enceinte", nom: "Enceinte Bluetooth compacte", moment: "ambiance", description: "Un format facile à placer pour accompagner toute la nuit.", points: ["Format compact", "Connexion sans fil", "Facile à déplacer"], specs: { usage: "Musique", installation: "À poser", ambiance: "Dansante", réutilisable: "Oui" }, size: "large", image: "enceinte" },
+  { id: "coupes", nom: "Set de coupes transparentes", moment: "table", description: "Des verres coordonnés pour servir le toast de minuit.", points: ["Ligne élégante", "Lot pratique", "Table harmonieuse"], specs: { usage: "Boissons", installation: "À dresser", ambiance: "Élégante", réutilisable: "Oui" }, size: "small", image: "coupes" },
+  { id: "chemin-table", nom: "Chemin de table argenté", moment: "table", description: "Une base lumineuse qui structure la table sans surcharge.", points: ["Reflets argentés", "Pose simple", "Effet immédiat"], specs: { usage: "Table", installation: "À dérouler", ambiance: "Raffinée", réutilisable: "Oui" }, size: "small", image: "table" },
+  { id: "boites-cadeaux", nom: "Boîtes cadeaux à surprise", moment: "minuit", description: "De petits écrins à préparer pour le passage à la nouvelle année.", points: ["Présentation soignée", "Formats utiles", "À personnaliser"], specs: { usage: "Cadeaux", installation: "À préparer", ambiance: "Surprise", réutilisable: "Oui" }, size: "small", image: "cadeaux" },
+  { id: "cierges-magiques", nom: "Cierges magiques de fête", moment: "minuit", description: "Une touche étincelante à réserver au moment du décompte.", points: ["Effet lumineux", "Moment photo", "Usage ponctuel"], specs: { usage: "Célébration", installation: "À allumer", ambiance: "Étincelante", réutilisable: "Non" }, size: "small", image: "artifices" },
+];
