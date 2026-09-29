@@ -12,6 +12,6 @@ export function Countdown({ compact = false }: { compact?: boolean }) {
   const [time, setTime] = useState({ jours: 0, heures: 0, minutes: 0, secondes: 0 });
   useEffect(() => { setTime(parts()); const id = window.setInterval(() => setTime(parts()), 1000); return () => window.clearInterval(id); }, []);
   return <div className={compact ? "countdown compact" : "countdown"} aria-label={`${time.jours} jours, ${time.heures} heures, ${time.minutes} minutes et ${time.secondes} secondes avant le Nouvel An`}>
-    {Object.entries(time).map(([label, value]) => <div className="count-unit" key={label}><strong>{String(value).padStart(2, "0")}</strong><span>{compact ? label[0].toUpperCase() : label}</span></div>)}
+    {Object.entries(time).map(([label, value]) => <div className="count-unit" key={label}><strong>{String(value).padStart(2, "0")}</strong><span>{compact ? (label[0] ?? "").toUpperCase() : label}</span></div>)}
   </div>;
 }
