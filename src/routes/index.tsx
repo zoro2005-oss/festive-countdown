@@ -4,7 +4,6 @@ import { products } from "@/data/products";
 import { MinuitPage } from "@/components/MinuitPage";
 
 export const Route = createFileRoute("/")({
-  ssr: false,
   head: () => ({
     meta: [
       { title: "Minuit Pile — Les essentiels du réveillon, heure par heure" },
