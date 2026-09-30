@@ -16,7 +16,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const filters = [{id:"all",label:"Tout"}, ...moments.map((m) => ({id:m.id,label:m.heure}))];
 const faq = [
-  ["Les prix sont-ils affichés ?", "Non. Les prix changent souvent : vérifiez toujours le prix, le vendeur et la livraison directement sur Amazon.fr."],
+  ["Les prix sont-ils affichés ?", "Oui, à titre indicatif. Les prix changent souvent : vérifiez toujours le prix, le vendeur et la livraison directement sur Amazon.fr."],
   ["Les liens sont-ils affiliés ?", AFFILIATE_TAG ? "Oui. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises." : "Non, le tag d’affiliation n’est pas activé actuellement."],
   ["Puis-je comparer les produits ?", "Oui. Ajoutez jusqu’à trois essentiels au comparateur pour lire leurs caractéristiques sur une même ligne."],
   ["Mes données sont-elles collectées ?", "Non. Minuit Pile ne demande aucun compte, aucune donnée bancaire et aucun formulaire personnel."],
